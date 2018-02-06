@@ -1,0 +1,7 @@
+Welcome to the vagrant_mysql_drbd_pacemaker wiki!
+If you have the following error 
+
+> amd-v-is-being-used-by-another-hypervisor-verr-svm-in-use
+
+use this solution 
+https://askubuntu.com/questions/403591/amd-v-is-being-used-by-another-hypervisor-verr-svm-in-use
